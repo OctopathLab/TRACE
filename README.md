@@ -24,6 +24,7 @@ repository is the adapter and its training: the objective, the sampler, and the 
 generator. The reported numbers were produced by fitting a Cox
 head on the resulting frozen embeddings and applying it to external cohorts without
 retraining.
+**Paper:** [arXiv preprint](https://arxiv.org/abs/2612.08446)
 
 ## Reported results
 
